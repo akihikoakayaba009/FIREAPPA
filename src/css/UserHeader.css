@@ -1,0 +1,48 @@
+/* =====================
+   Arquivo: UserHeader.css
+   ===================== */
+
+.user-header {
+  background-color: #1f2937; /* bg-gray-900 */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.user-header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-header-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.user-header-nav {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-link {
+  color: #9ca3af; /* text-gray-400 */
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #3b82f6; /* blue-500 */
+  transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+  .user-header-container {
+    flex-direction: row;
+  }
+}

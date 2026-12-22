@@ -1,0 +1,77 @@
+/* EpisodioPage.css */
+
+/* Container principal */
+.episodio-page {
+  min-height: 100vh;
+  background-color: #1f2937; /* gray-900 */
+  color: #ffffff;
+  padding: 1.5rem; /* Tailwind p-6 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título do episódio */
+.episodio-title {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 700;
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center;
+}
+
+.episodio-player-wrapper {
+  width: 100%;
+  max-width: 64rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* remove padding-top e usa height automático */
+  position: relative;
+}
+
+/* Player full size */
+.episodio-player-wrapper .video-react {
+  width: 100% !important;
+  height: auto !important; /* altura automática para não cortar */
+  aspect-ratio: 16 / 9; /* mantém proporção */
+  display: block;
+}
+/* Descrição do episódio */
+.episodio-description {
+  color: #d1d5db; /* text-gray-300 */
+  text-align: center;
+  max-width: 42rem; /* max-w-2xl */
+}
+
+/* Responsividade */
+@media (max-width: 640px) {
+  .episodio-title {
+    font-size: 1.5rem; /* text-2xl em mobile */
+  }
+  .episodio-player-wrapper {
+    max-width: 100%;
+  }
+}
+@media (min-width: 640px) and (max-width: 768px) {
+  .episodio-player-wrapper {
+    max-width: 36rem; /* sm:max-w-xl */
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .episodio-player-wrapper {
+    max-width: 42rem; /* md:max-w-2xl */
+  }
+}
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .episodio-player-wrapper {
+    max-width: 48rem; /* lg:max-w-3xl */
+  }
+}
+@media (min-width: 1280px) {
+  .episodio-player-wrapper {
+    max-width: 64rem; /* xl:max-w-4xl */
+  }
+}
